@@ -1,0 +1,13 @@
+# Logs
+*.log
+
+# Entornos / caches
+__pycache__/
+node_modules/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Secretos
+.env
